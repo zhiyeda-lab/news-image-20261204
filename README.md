@@ -11,14 +11,14 @@ Germany summoning Russia's envoy, Trump's permitting reform and the Gaza
 stabilisation force, the strongest El Niño since 1950, and Bitcoin's worst
 day in four years.
 
-`main.ts` (Node 22, standard library only) copies the bundled `entry.png` to
+`main.py` (Python 3, standard library only) copies the bundled `entry.png` to
 `/output/entry.png`. The image was rendered deterministically with
 `gen_image.py` (Python + Pillow): same bytes on every run.
 
 ## Run it
 
 ```sh
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
 ```
 
 ---
